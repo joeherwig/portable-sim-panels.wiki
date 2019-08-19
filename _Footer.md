@@ -1,4 +1,4 @@
-<img src="https://joeherwig.github.io/EDST-Flightsim-Scenery_Hahnweide-Kirchheim-unter-Teck/images/JOE-Simtech-Logo.svg" width="100px">
+<a href="https://joesimtech.com"><img src="https://joeherwig.github.io/EDST-Flightsim-Scenery_Hahnweide-Kirchheim-unter-Teck/images/JOE-Simtech-Logo.svg" width="100px"></a>
 
 This application is available as FOSS (Free and open source Software) under the the <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons 'by-nc-sa 4.0'-license.</a>
 
