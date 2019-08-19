@@ -19,11 +19,12 @@ To ensure always 100% crisp and sharp views and perfect scaleability for device 
 Additionally to the standard-gauges which suit for a couple of aircraft - as standard aircraft instruments in real world do - we created a few vehicle specific gauges.
 
 ## ATC plaques
-<img src="https://github.com/joeherwig/portable-sim-panels/blob/master/public/panels/RealAir%20Duke%20Turbine%20V2/B60T-ATC-badge.svg" width="50%">
+Those "gauges" are used to display type and Callsign (aircraft registration) on your panel. This is sometimes a great hint, if you fly online different aircrafts and you want the correct aircraft registration shown for hassle free ATC communications.
+<img src="https://github.com/joeherwig/portable-sim-panels/blob/master/public/panels/RealAir%20Duke%20Turbine%20V2/B60T-ATC-badge.svg" width="25%">
 
-<img src="https://github.com/joeherwig/portable-sim-panels/blob/master/public/panels/RealAir%20Lancair%20Legacy%20V2/Lancair-Legacy-ATC-badge.svg" width="50%">
+<img src="https://github.com/joeherwig/portable-sim-panels/blob/master/public/panels/RealAir%20Lancair%20Legacy%20V2/Lancair-Legacy-ATC-badge.svg" width="25%">
 
-<img src="https://github.com/joeherwig/portable-sim-panels/blob/master/public/panels/Airbus%20A320/A320-ATC-badge.svg" width="50%">
+<img src="https://github.com/joeherwig/portable-sim-panels/blob/master/public/panels/Airbus%20A320/A320-ATC-badge.svg" width="25%">
 
 # Community gauges
 I's love if you contribute to this repo. 
