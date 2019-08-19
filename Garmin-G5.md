@@ -22,4 +22,8 @@ the [Garmin G5](https://buy.garmin.com/en-US/US/p/570665) is a great flight inst
 - AUTOPILOT ALTITUDE LOCK
 - AUTOPILOT ALTITUDE
 
-
+# index.html - code
+The Code to be added to the index.html is just:
+```
+<object id="Garmin-G5" data="../../standardgauges/Garmin-G5.svg" type="image/svg+xml"></object>
+```
