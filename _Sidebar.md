@@ -1,1 +1,4 @@
 - [Home](Home)
+- [panels](Panels)
+- [Gauges](Gauges)
+  - [Garmin G5](Garmin-G5)
