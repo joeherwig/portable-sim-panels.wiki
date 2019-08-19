@@ -20,6 +20,7 @@ Additionally to the standard-gauges which suit for a couple of aircraft - as sta
 
 ## ATC plaques
 Those "gauges" are used to display type and Callsign (aircraft registration) on your panel. This is sometimes a great hint, if you fly online different aircrafts and you want the correct aircraft registration shown for hassle free ATC communications.
+
 <img src="https://github.com/joeherwig/portable-sim-panels/blob/master/public/panels/RealAir%20Duke%20Turbine%20V2/B60T-ATC-badge.svg" width="25%">
 
 <img src="https://github.com/joeherwig/portable-sim-panels/blob/master/public/panels/RealAir%20Lancair%20Legacy%20V2/Lancair-Legacy-ATC-badge.svg" width="25%">
