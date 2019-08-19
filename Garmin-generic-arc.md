@@ -34,6 +34,6 @@ See the example of the [RealAir Duke Turbine V2](https://github.com/joeherwig/po
 
 See the detailed description of the different configuration parameters at [config.json Description](config.json).
 
-<img src="https://github.com/joeherwig/portable-sim-panels/blob/master/public/standardgauges/Garmin-generic-arc.svg" width="50%"/>
+As you can see in those rendered examples the ranges (min-max) and the start and end-angle can be defined per gauge. Also the colors and values for warning and ranges as well as the respective labels.
 <img src="https://github.com/joeherwig/portable-sim-panels/wiki/img/GARMIN_generic_arc_ENG_TRQ.png"/>
 <img src="https://github.com/joeherwig/portable-sim-panels/wiki/img/GARMIN_generic_arc_TRIM+FLAPS.png"/>
