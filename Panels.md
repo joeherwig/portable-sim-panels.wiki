@@ -35,3 +35,15 @@ By creating a clever set of index.html and panel.css you can even create respons
 # [config.json](config.json)
 Aircraft specific gauge parameters
 See the [config.json](config.json) for a detailed description how to change the behaviour of the panels per each vehicle / livery. It is used to set the marks for the different speeds, set warning- and alert-marks for engine-gauges, etc.
+
+# index.pug &amp; panel.sass
+I prefer writing code for websites using a cleaner and less irritating format, which is the reason why my panel folders also contain those pug and sass-files.
+For both formats you need to "compile" them to HTML and CSS before using it within this repo. There is no need for you to work with those types, as you can use HTML and CSS directly.
+
+## [PUG](https://pugjs.org/language/attributes.html)
+is a short form how to write HTML / XML files in a shorter, easier to read form.
+See https://pugjs.org/language/attributes.html for details.
+
+## [SASS](https://sass-lang.com/)
+is a shorter form how to write CSS files in a shorter, easier to read form. It also enables much more flexibility to working with CSS.
+See https://sass-lang.com/ for details.
