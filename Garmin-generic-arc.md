@@ -39,7 +39,6 @@ See the detailed description of the different configuration parameters at [confi
 
 As you can see in those rendered examples the ranges (min-max) and the start and end-angle can be defined per gauge. Also the colors and values for warning and ranges as well as the respective labels.
 
-<<<<<<< HEAD
 # Properties
 - `label` is displayed above the clear-text value
 - `rangemin` defines the lowest numeric value to be displayed. 
