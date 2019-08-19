@@ -2,6 +2,9 @@
 
 This very simple but versatile gauge can be used to display plenty of values.
 
+<img src="https://github.com/joeherwig/portable-sim-panels/wiki/img/GARMIN_generic_arc_ENG_TRQ.png"/>
+<img src="https://github.com/joeherwig/portable-sim-panels/wiki/img/GARMIN_generic_arc_TRIM+FLAPS.png"/>
+
 # Configuration
 Its behaviour is configured within the panel specific config.json.
 See the example of the [RealAir Duke Turbine V2](https://github.com/joeherwig/portable-sim-panels/blob/master/public/panels/RealAir%20Duke%20Turbine%20V2/config.json) for the `ENG_1_TORQUE` for instance:
@@ -11,7 +14,7 @@ See the example of the [RealAir Duke Turbine V2](https://github.com/joeherwig/po
     "label": "TRQ LB/ft",
     "rangemin": 0,
     "rangemax": 2000,
-    "calculatedValue": "x /14 * 12",
+    "calculatedValue": "x * 6 / 7",
     "ranges": [
       {
         "color": "green",
@@ -35,5 +38,15 @@ See the example of the [RealAir Duke Turbine V2](https://github.com/joeherwig/po
 See the detailed description of the different configuration parameters at [config.json Description](config.json).
 
 As you can see in those rendered examples the ranges (min-max) and the start and end-angle can be defined per gauge. Also the colors and values for warning and ranges as well as the respective labels.
-<img src="https://github.com/joeherwig/portable-sim-panels/wiki/img/GARMIN_generic_arc_ENG_TRQ.png"/>
-<img src="https://github.com/joeherwig/portable-sim-panels/wiki/img/GARMIN_generic_arc_TRIM+FLAPS.png"/>
+
+# Properties
+- `label` is displayed above the clear-text value
+- `rangemin` defines the lowest numeric value to be displayed. 
+- `rangemax` defines the highest numeric value to be displayed. 
+- `calculatedValue` offers you the ability to assign a recalculation that is evaluated for each received value. An assigned String with the text `"x * 6 / 7"`  <img src="https://latex.codecogs.com/svg.latex?\Large&space;value=x*\frac{6}{7}" /> will first replace the `x` with the received value and afterwards evaluate the whole expression, before rendering the calculated. value.
+- `ranges` define different colored marked ranges on the gauge. As this is an array, you can define multiple ranges per gauge.
+  - `color` sets the color of the range-mark
+  - `minValue` defines, where the range starts
+  - `maxValue` defines, where the range ends
+  - `width` defines the thickness of the range to be displayed when the hand is not within the range
+  - `activewidth` defines the thickness of the range to be displayed when the hand is within the range. this can be used to bring the pilots attention to specific values. See above example for *TRQ LB/ft (left version)* or *Elev trim*.
