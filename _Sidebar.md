@@ -1,5 +1,5 @@
 - [Home](Home)
-- [panels](Panels)
+- [Panels](Panels)
 - [Gauges](Gauges)
   - [Garmin G5](Garmin-G5)
   - [Garmin G5 autopilot annunciator bar](Garmin-G5-AP-bar)
