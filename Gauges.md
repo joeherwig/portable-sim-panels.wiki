@@ -16,7 +16,7 @@ To ensure always 100% crisp and sharp views and perfect scaleability for device 
 <img src="https://github.com/joeherwig/portable-sim-panels/blob/master/public/standardgauges/Bendix-King_DME_KDI-573.svg" width="50%"/>
 
 # [Gear-indicator](Gear-indicator)
-<img src="https://github.com/joeherwig/portable-sim-panels/blob/master/public/standardgauges/gear-indicator.svg" width="50%">
+<img src="img/Gear-Indicator_extended.png" width="100px">
 
 # More specific gauges
 Additionally to the standard-gauges which suit for a couple of aircraft - as standard aircraft instruments in real world do - we created a few vehicle specific gauges.

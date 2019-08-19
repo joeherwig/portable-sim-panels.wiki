@@ -1,14 +1,14 @@
 # Gear-indicator
 The gear-indicator is used for retractable-gear-aircraft.
 the three items for 
-- GEAR_LEFT
-- GEAR_CENTER
-- GEAR_RIGHT
+- GEAR_LEFT_POSITION
+- GEAR_CENTER_POSITION
+- GEAR_RIGHT_POSITION
 
 are able to distinguish between 
-- retracted (empty circle)
-- traveling (orange filled circle)
-- extended (green filled circle)
+- retracted: <img src="img/Gear-Indicator_retracted.png" width="100px">
+- traveling: <img src="img/Gear-Indicator_traveling.png" width="100px">
+- extended: <img src="img/Gear-Indicator_extended.png" width="100px">
 
 <img src="https://github.com/joeherwig/portable-sim-panels/blob/master/public/standardgauges/gear-indicator.svg" width="50%">
 
