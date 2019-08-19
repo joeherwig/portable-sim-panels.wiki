@@ -22,4 +22,27 @@ the [Garmin G5](https://buy.garmin.com/en-US/US/p/570665) is a great flight inst
 - AUTOPILOT ALTITUDE LOCK
 - AUTOPILOT ALTITUDE
 
-
+# Configuration
+within the [config.json](config.json) you can configure the speed indicators using the following parameters
+```
+  "AIRSPEED_INDICATED": {
+    "whitebarstart": 56,
+    "whitebarend": 122,
+    "greenbarstart": 58,
+    "greenbarend": 230,
+    "yellowbarstart": 230,
+    "yellowbarend": 290,
+    "marker": {
+      "fe": 120,
+      "ge": 140,
+      "vne": 290,
+      "r": 290,
+      "x": 100,
+      "y": 135,
+      "cc": 145,
+      "aprf": 95,
+      "aprc": 105
+    }
+  }
+```
+With this parameters you can set the colored ranges and markers being shown on your IAS-bar so that you have the corresponding hints always available without the need of remembering each aircraft speed.
