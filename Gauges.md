@@ -19,7 +19,8 @@ To ensure always 100% crisp and sharp views and perfect scaleability for device 
 Additionally to the standard-gauges which suit for a couple of aircraft - as standard aircraft instruments in real world do - we created a few vehicle specific gauges.
 
 ## ATC plaques
-Those "gauges" are used to display type and Callsign (aircraft registration) on your panel. This is sometimes a great hint, if you fly online different aircrafts and you want the correct aircraft registration shown for hassle free ATC communications.
+Those "gauges" are used to display type and aircraft registration on your panel. The current registration of the selected vehicle (and livery) is dynamically inserted on load. 
+This is sometimes a great hint, if you fly online different aircrafts and you want the correct aircraft registration shown for hassle free ATC communications.
 
 <img src="https://github.com/joeherwig/portable-sim-panels/blob/master/public/panels/RealAir%20Duke%20Turbine%20V2/B60T-ATC-badge.svg" width="25%">
 
