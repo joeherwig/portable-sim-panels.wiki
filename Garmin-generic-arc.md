@@ -43,7 +43,9 @@ As you can see in those rendered examples the ranges (min-max) and the start and
 - `label` is displayed above the clear-text value
 - `rangemin` defines the lowest numeric value to be displayed. 
 - `rangemax` defines the highest numeric value to be displayed. 
-- `calculatedValue` offers you the ability to assign a recalculation that is evaluated for each received value. An assigned String with the text `"x * 6 / 7"`  <img src="https://latex.codecogs.com/svg.latex?\Large&space;value=x*\frac{6}{7}" /> will first replace the `x` with the received value and afterwards evaluate the whole expression, before rendering the calculated. value.
+- `calculatedValue` offers you the ability to assign a recalculation that is evaluated for each received value.
+**Example**: An assigned String with the text `"x * 6 / 7"` equals to the formula
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;value=x*\frac{6}{7}" /> and will first replace the `x` with the received value and afterwards evaluate the whole expression, before rendering the calculated value.
 - `ranges` define different colored marked ranges on the gauge. As this is an array, you can define multiple ranges per gauge.
   - `color` sets the color of the range-mark
   - `minValue` defines, where the range starts
