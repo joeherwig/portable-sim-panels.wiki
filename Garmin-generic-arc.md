@@ -35,3 +35,5 @@ See the example of the [RealAir Duke Turbine V2](https://github.com/joeherwig/po
 See the detailed description of the different configuration parameters at [config.json Description](config.json).
 
 <img src="https://github.com/joeherwig/portable-sim-panels/blob/master/public/standardgauges/Garmin-generic-arc.svg" width="50%"/>
+<img src="https://github.com/joeherwig/portable-sim-panels/wiki/img/GARMIN_generic_arc_ENG_TRQ.png"/>
+<img src="https://github.com/joeherwig/portable-sim-panels/wiki/img/GARMIN_generic_arc_TRIM+FLAPS.png"/>

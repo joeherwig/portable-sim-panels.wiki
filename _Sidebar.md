@@ -3,4 +3,5 @@
 - [Gauges](Gauges)
   - [Garmin G5](Garmin-G5)
   - [Garmin G5 autopilot annunciator bar](Garmin-G5-AP-bar)
+  - [GARMIN generic Arc](Garmin-generic-arc)
   - [Bendix-King DME KDI-573](Bendix-King_DME_KDI-573)
