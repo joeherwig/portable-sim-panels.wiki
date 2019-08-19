@@ -2,3 +2,4 @@
 - [panels](Panels)
 - [Gauges](Gauges)
   - [Garmin G5](Garmin-G5)
+  - [Bendix-King DME KDI-573](Bendix-King_DME_KDI-573)
