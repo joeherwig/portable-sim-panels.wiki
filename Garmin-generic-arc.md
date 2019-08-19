@@ -39,6 +39,7 @@ See the detailed description of the different configuration parameters at [confi
 
 As you can see in those rendered examples the ranges (min-max) and the start and end-angle can be defined per gauge. Also the colors and values for warning and ranges as well as the respective labels.
 
+<<<<<<< HEAD
 # Properties
 - `label` is displayed above the clear-text value
 - `rangemin` defines the lowest numeric value to be displayed. 
@@ -50,3 +51,10 @@ As you can see in those rendered examples the ranges (min-max) and the start and
   - `maxValue` defines, where the range ends
   - `width` defines the thickness of the range to be displayed when the hand is not within the range
   - `activewidth` defines the thickness of the range to be displayed when the hand is within the range. this can be used to bring the pilots attention to specific values. See above example for *TRQ LB/ft (left version)* or *Elev trim*.
+=======
+## Properties
+
+
+<img src="https://github.com/joeherwig/portable-sim-panels/wiki/img/GARMIN_generic_arc_ENG_TRQ.png"/>
+<img src="https://github.com/joeherwig/portable-sim-panels/wiki/img/GARMIN_generic_arc_TRIM+FLAPS.png"/>
+>>>>>>> a82515cb98a327bc2cf232e94c7dcdea22edb119
