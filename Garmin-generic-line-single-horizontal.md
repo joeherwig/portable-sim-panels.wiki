@@ -6,7 +6,7 @@ This very simple but versatile gauge can be used to display plenty of values.
 
 # Configuration
 Its behaviour is configured within the panel specific config.json.
-See the example of the [RealAir Duke Turbine V2](https://github.com/joeherwig/portable-sim-panels/blob/master/public/panels/RealAir%20Duke%20Turbine%20V2/config.json) for the `GENERAL_ENG_1_OIL_PRESSURE` for instance:
+See the examples of the RealAir Lancair Legacy for the for instance:
 
 ```
   "GENERAL_ENG_1_OIL_PRESSURE": {
@@ -39,6 +39,50 @@ See the example of the [RealAir Duke Turbine V2](https://github.com/joeherwig/po
         "alerttext": "high",
         "minValue": 101,
         "maxValue": 120,
+        "width": 1,
+        "activewidth": 15
+      }
+    ]
+  },
+  "GENERAL_ENG_1_OIL_TEMPERATURE": {
+    "rangemin": 0,
+    "rangemax": 140,
+    "calculatedValue":"x / 16384 * 140",
+    "label": "Oil Temp °C",
+    "baseStyle": {
+      "rulerwidth": 2
+    },
+    "ranges": [
+      {
+        "color": "orange",
+        "alerttype": "warning",
+        "alerttext": "low",
+        "minValue": 37,
+        "maxValue": 75,
+        "width": 1,
+        "activewidth": 15
+      },
+      {
+        "color": "green",
+        "minValue": 76,
+        "maxValue": 93,
+        "width": 1
+      },
+      {
+        "color": "orange",
+        "alerttype": "warning",
+        "alerttext": "high",
+        "minValue": 94,
+        "maxValue": 114,
+        "width": 1,
+        "activewidth": 15
+      },
+      {
+        "color": "red",
+        "alerttype": "warning",
+        "alerttext": "high",
+        "minValue": 115,
+        "maxValue": 130,
         "width": 1,
         "activewidth": 15
       }
