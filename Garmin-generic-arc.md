@@ -1,4 +1,4 @@
-# Garmin generic ARC
+# GARMIN generic arc
 
 This very simple but versatile gauge can be used to display plenty of values.
 
