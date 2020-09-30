@@ -15,6 +15,11 @@ See the example of the [RealAir Duke Turbine V2](https://github.com/joeherwig/po
     "rangemin": 0,
     "rangemax": 2000,
     "calculatedValue": "x * 6 / 7",
+    "baseStyle": {
+      "rulerwidth": 2,
+      "arcMinAngle": -100,
+      "arcMaxAngle": 110
+    },
     "ranges": [
       {
         "color": "green",
@@ -44,6 +49,9 @@ As you can see in those rendered examples the ranges (min-max) and the start and
 - `rangemin` defines the lowest numeric value to be displayed. 
 - `rangemax` defines the highest numeric value to be displayed. 
 - `calculatedValue` offers you the ability to assign a recalculation that is evaluated for each received value.
+- `baseStyle.rulerwidth` can be optionally used to set the standard ruler width. (defaults to `2` if not set
+- `baseStyle.arcMinAngle` can be optionally used to set the starting angle measured from the 12 'o clock position. Defaults to `-140` if not set explicitly
+ - `baseStyle.arcMaxAngle` can be optionally used to set the starting angle measured from the 12 'o clock position. Defaults to `110` if not set explicitly
 **Example**: An assigned String with the text `"x * 6 / 7"` equals to the formula
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;value=x*\frac{6}{7}" /> and will first replace the `x` with the received value and afterwards evaluate the whole expression, before rendering the calculated value.
 - `ranges` define different colored marked ranges on the gauge. As this is an array, you can define multiple ranges per gauge.

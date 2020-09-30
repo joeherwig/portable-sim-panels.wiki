@@ -23,29 +23,66 @@ the [Garmin G5](https://buy.garmin.com/en-US/US/p/570665) is a great flight inst
 - AUTOPILOT ALTITUDE
 
 # Configuration
-within the [config.json](config.json) you can configure the speed indicators using the following parameters
+within the [config.json](config.json) you can configure the speed indicators using the following style:
 ```
   "AIRSPEED_INDICATED": {
-    "whitebarstart": 56,
-    "whitebarend": 122,
-    "greenbarstart": 58,
-    "greenbarend": 230,
-    "yellowbarstart": 230,
-    "yellowbarend": 290,
-    "marker": {
-      "fe": 120,
-      "ge": 140,
-      "vne": 290,
-      "r": 290,
-      "x": 100,
-      "y": 135,
-      "cc": 145,
-      "aprf": 95,
-      "aprc": 105
-    }
+    "speedBands": [
+      {
+        "color": "green",
+        "min": 66,
+        "max": 178,
+        "width": 5
+      },
+      {
+        "color": "white",
+        "min": 60,
+        "max": 91,
+        "width": 1.5
+      },
+      {
+        "color": "yellow",
+        "min": 129,
+        "max": 178.5,
+        "width": 5
+      },
+      {
+        "color": "#ff0000",
+        "min": 153,
+        "max": 178,
+        "width": 3
+      },
+      {
+        "color": "red",
+        "min": 178,
+        "max": 200,
+        "width": 20
+      }
+    ],
+    "markers": [
+      {
+        "type": "vne",
+        "value": 178
+      },
+      {
+        "type": "Y",
+        "value": 80
+      },
+      {
+        "type": "R",
+        "value": 69
+      },
+      {
+        "type": "TO",
+        "value": 70
+      }
+    ]
   }
 ```
-With this parameters you can set the colored ranges and markers being shown on your IAS-bar so that you have the corresponding hints always available without the need of remembering each aircraft speed.
+As "speedBands" and "markers" are arrays, you can define of course how many and "named" markers (and speedBands) if you like. So if you know the X-Speed for the best angle of climb you can just add the marker if you like.
+See also https://en.wikipedia.org/wiki/V_speeds for other options.
+
+
+With this parameters you can set the colored ranges and markers being shown on your IAS-bar so that you have the corresponding hints always available without the need of remembering each aircraft speed, which is especially helpful when you fly multiple planes.
 
 # index.html - code
 The Code to be added to the index.html is just:
