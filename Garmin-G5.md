@@ -1,4 +1,4 @@
-# The Garmin G5 electronic flight instrument
+# The GARMIN G5 electronic flight instrument
 
 the [Garmin G5](https://buy.garmin.com/en-US/US/p/570665) is a great flight instrument that is cappable of showing a couple of information on one single display.
 

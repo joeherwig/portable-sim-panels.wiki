@@ -1,4 +1,4 @@
-# Garmin generic line single horizontal
+# GARMIN generic line single horizontal
 
 This very simple but versatile gauge can be used to display plenty of values.
 

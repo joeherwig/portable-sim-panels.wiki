@@ -13,7 +13,7 @@ To ensure always 100% crisp and sharp views and perfect scaleability for device 
 <img src="https://github.com/joeherwig/portable-sim-panels/wiki/img/GARMIN_generic_arc_TRIM+FLAPS.png"/>
 
 ## [GARMIN generic line single horizontal](Garmin-generic-line-single-horizontal)
-<img src="https://github.com/joeherwig/portable-sim-panels/wiki/img/Garmin_generic_line_single_horizontal_Oil.png"/>
+<img src="https://github.com/joeherwig/portable-sim-panels/wiki/img/Garmin_generic_line_single_horizontal_Oil.png" width="220px"/>
 
 ## [Bendix-King DME KDI-573](Bendix-King_DME_KDI-573)
 <img src="https://github.com/joeherwig/portable-sim-panels/blob/master/public/standardgauges/Bendix-King_DME_KDI-573.svg" width="50%"/>
