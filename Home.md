@@ -20,3 +20,4 @@ So `FSLabs A320 CFM Thomas Cook D-AJHW` Livery would load from the available fol
 ## panels.json
 The [panels.json](https://github.com/joeherwig/portable-sim-panels/blob/master/public/panels/panels.json) is used to list all panels you want to have available within your system. Each entry should point to the path underneath the [`panels\` folder](https://github.com/joeherwig/portable-sim-panels/tree/master/public/panels).
 You really need to be sure, to have the folder on your file system and the corresponding name written exactly the same.
+If you're using my portable-sim-panels-fsuipc-server, the panels.json can be generated automatically on startup, with listing all folders (panels) underneath the `panels` folder.
