@@ -4,6 +4,10 @@ here i describe the available components and where they get their corresponding 
 
 <img src="https://joachim.herwigs.info/img/example_Duke_iPad.png" alt="portable-sim-panels on iPad" width="100%">
 
+Diamond DA40 NG-example on Smartphone:
+
+<img src="img/DA40_NG_cellular.jpg" alt="portable-sim-panels on iPad" width="100%">
+
 # Index page
 The [index page](https://github.com/joeherwig/portable-sim-panels/blob/master/public/index.html) is just displaying a QR-Code so that you can easily open the portable-sim-panels with your mobile device by just using your camera or any qr-code scanner app.
 
